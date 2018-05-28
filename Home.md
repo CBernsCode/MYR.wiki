@@ -1,1 +1,1 @@
-Welcome to the aframe-react wiki!
+Welcome to the MYR.js wiki!
